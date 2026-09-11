@@ -1,4 +1,4 @@
-# 🚀 Pratik Mandge | Full-Stack | AI/ML | Fintech Development Engineer
+# 🚀 Pratik Mandge | Full-Stack | AI/ML | Fintech Development Engineer (Tech Team Lead)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pratik--mandge-blue?style=flat-square&logo=linkedin&style=plastic)](https://linkedin.com/in/pratik-mandge)
 [![LeetCode](https://img.shields.io/badge/LeetCode-pratikmandge-orange?style=flat-square&logo=leetcode&style=plastic)](https://leetcode.com/pratikmandge)
