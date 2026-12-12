@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 180" width="830" height="180" role="img" aria-label="Pratik Mandge: Tech Team Lead @ OneFin / Full-Stack · AI/ML · Fintech / Python · Django · React · Spring Boot">
+<style>
+.name{font:700 36px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#fff}
+.line{font:20px SFMono-Regular,Consolas,Menlo,monospace;fill:#9ecbff}
+@keyframes show{0%{opacity:1}33.33%,100%{opacity:0}}
+.cur{animation:blink .8s step-end infinite}@keyframes blink{50%{opacity:0}}
+.star{animation:tw 2.4s ease-in-out infinite alternate}@keyframes tw{from{opacity:.15}to{opacity:1}}
+.orbit{transform-origin:700px 90px;animation:spin 9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.l0{opacity:0;animation:show 12s step-end 0s infinite}
+.c0{animation:t0 12s steps(23,end) 0s infinite}
+@keyframes t0{0%{transform:translateX(0)}15.00%,27.33%{transform:translateX(276px)}32.67%,100%{transform:translateX(0)}}
+.l1{opacity:0;animation:show 12s step-end 4s infinite}
+.c1{animation:t1 12s steps(28,end) 4s infinite}
+@keyframes t1{0%{transform:translateX(0)}15.00%,27.33%{transform:translateX(336px)}32.67%,100%{transform:translateX(0)}}
+.l2{opacity:0;animation:show 12s step-end 8s infinite}
+.c2{animation:t2 12s steps(37,end) 8s infinite}
+@keyframes t2{0%{transform:translateX(0)}15.00%,27.33%{transform:translateX(444px)}32.67%,100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.l0{opacity:1}[class^=c]{display:none}}
+</style>
+<rect width="830" height="180" rx="12" fill="#0b0d2a"/>
+<circle class="star" style="animation-delay:0.00s" cx="560" cy="30" r="2.5" fill="#fff"/>
+<circle class="star" style="animation-delay:0.35s" cx="610" cy="140" r="1.5" fill="#fff"/>
+<circle class="star" style="animation-delay:0.70s" cx="655" cy="62" r="1.5" fill="#fff"/>
+<circle class="star" style="animation-delay:1.05s" cx="790" cy="28" r="2.5" fill="#fff"/>
+<circle class="star" style="animation-delay:1.40s" cx="800" cy="132" r="1.5" fill="#fff"/>
+<circle class="star" style="animation-delay:1.75s" cx="520" cy="70" r="1.5" fill="#fff"/>
+<circle class="star" style="animation-delay:2.10s" cx="470" cy="150" r="2.5" fill="#fff"/>
+<circle class="star" style="animation-delay:2.45s" cx="730" cy="160" r="1.5" fill="#fff"/>
+<circle cx="700" cy="90" r="26" fill="#6e5bd6"/>
+<circle cx="700" cy="90" r="50" fill="none" stroke="#2f81f7" stroke-opacity=".45"/>
+<g class="orbit"><circle cx="750" cy="90" r="7" fill="#58e0c0"/></g>
+<text x="40" y="70" class="name">Pratik Mandge</text>
+<g class="l0"><text x="40" y="118" class="line" textLength="276" lengthAdjust="spacingAndGlyphs">Tech Team Lead @ OneFin</text><g class="c0"><rect x="40" y="96" width="288" height="30" fill="#0b0d2a"/><rect class="cur" x="41" y="99" width="10" height="23" fill="#58a6ff"/></g></g>
+<g class="l1"><text x="40" y="118" class="line" textLength="336" lengthAdjust="spacingAndGlyphs">Full-Stack · AI/ML · Fintech</text><g class="c1"><rect x="40" y="96" width="348" height="30" fill="#0b0d2a"/><rect class="cur" x="41" y="99" width="10" height="23" fill="#58a6ff"/></g></g>
+<g class="l2"><text x="40" y="118" class="line" textLength="444" lengthAdjust="spacingAndGlyphs">Python · Django · React · Spring Boot</text><g class="c2"><rect x="40" y="96" width="456" height="30" fill="#0b0d2a"/><rect class="cur" x="41" y="99" width="10" height="23" fill="#58a6ff"/></g></g>
+</svg>
