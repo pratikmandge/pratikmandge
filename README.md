@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" alt="Pratik Mandge — animated header" width="830"/>
+</p>
+
 # 🚀 Pratik Mandge | Full-Stack | AI/ML | Fintech Development Engineer (Tech Team Lead)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pratik--mandge-blue?style=flat-square&logo=linkedin&style=plastic)](https://linkedin.com/in/pratik-mandge)
